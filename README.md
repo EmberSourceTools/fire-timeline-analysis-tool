@@ -32,6 +32,7 @@ No installer or hosted account is required. The application is designed to run l
 
 [INSERT SCREENSHOT OF THE SOURCE MANAGEMENT INTERFACE SHOWING SOURCE DETAILS AND ASSOCIATED EVENT INFORMATION]
 
+Example of dialog box to add a new source:
 <img src= "docs/Source.png">
 
 ## Features
