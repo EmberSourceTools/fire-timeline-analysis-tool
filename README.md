@@ -7,7 +7,7 @@ The tool supports transparent, source-based reconstruction of events. It does no
 Download and run
 Download the latest release
 No installer or hosted account is required. The application is designed to run locally in a compatible desktop browser.
-Open the Releases page linked above and select the latest published version. If no release is available, use the versioned HTML file in the repository.
+Open the Releases page linked above and select the latest published version.
 Download the HTML application to a local folder.
 Open the HTML file in a current version of Microsoft Edge or another compatible desktop browser.
 Create a case, enter case information, and add sources and events.
