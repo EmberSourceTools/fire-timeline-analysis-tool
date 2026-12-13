@@ -63,7 +63,7 @@ See the full license notice in the application source and the repository's `LICE
 
 ## Issues and feedback
 
-Use this repository's **Issues** tab, if enabled, to report reproducible defects or suggest improvements. Include:
+Use this repository's **Issues** tab to report reproducible defects or suggest improvements. Include:
 
 - Application version and browser version
 - Steps to reproduce the issue
