@@ -2,9 +2,7 @@
 
 **EmberSource Tools | Offline investigative timeline analysis**
 
-An offline, browser-based application for organizing, analyzing, and presenting time-based information during fire investigations.
-
-The tool supports transparent, source-based reconstruction of events. It does **not** determine origin or cause, replace investigative judgment, or independently establish the reliability or admissibility of evidence.
+The **Fire Timeline Analysis Tool** is an offline, browser-based application designed for fire investigators to organize, analyze, reconstruct, and present incident timelines using multiple sources of evidence. Developed to support fire origin-and-cause investigations and forensic timeline analysis, the software provides source documentation, timestamp comparison, clock synchronization, temporal uncertainty assessment, and transparent, evidence-based event reconstruction. The application supports defensible investigative documentation but does not independently determine fire origin or cause, replace professional judgment, or establish the reliability or admissibility of evidence.
 
 **Development Status:** Version 1.0.4 represents the initial public release of the Fire Timeline Analysis Tool. The application is under continued development, and user feedback is encouraged. Investigators should independently validate outputs before operational or evidentiary use.
 
