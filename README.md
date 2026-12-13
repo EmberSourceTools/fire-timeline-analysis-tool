@@ -32,7 +32,7 @@ No installer or hosted account is required. The application is designed to run l
 
 [INSERT SCREENSHOT OF THE SOURCE MANAGEMENT INTERFACE SHOWING SOURCE DETAILS AND ASSOCIATED EVENT INFORMATION]
 
-docs/Add Source.png
+docs/Source.png
 
 ## Features
 
