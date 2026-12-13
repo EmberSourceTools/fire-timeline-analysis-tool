@@ -1,0 +1,125 @@
+FIRE TIMELINE ANALYSIS TOOL
+COPYRIGHT AND LICENSE NOTICE
+
+Copyright (c) 2026. All rights reserved except as expressly licensed below.
+
+IMPORTANT: This notice is intended for publication by the person or entity that
+owns or is authorized to license the original software. Confirm ownership and
+third-party permissions before distributing the software under these terms.
+
+1. BASE LICENSE
+
+Except for the exclusions identified below, original software source code,
+interface elements, documentation, and original assets in this repository for
+which the licensor holds the necessary rights (the "Licensed Material") are
+licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International Public License ("CC BY-NC-SA 4.0"):
+
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Official legal code:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+The official CC BY-NC-SA 4.0 legal code is incorporated by reference and governs
+the standard Creative Commons grant. Section 2 below provides a separate,
+additional permission from the licensor; it does not amend the published CC
+legal code or revoke any rights granted by that code.
+
+2. EXPRESS ADDITIONAL PERMISSION FOR COMPENSATED PROFESSIONAL SERVICES
+
+In addition to the permissions provided by CC BY-NC-SA 4.0, the licensor grants
+permission to reproduce, run, and make adaptations of the Licensed Material as
+reasonably necessary for performing compensated professional services, including
+paid fire and other investigations, inspections, code-compliance activities,
+consulting, expert-witness work, litigation support, training, education,
+report preparation, and comparable professional services.
+
+This permission applies to individuals, businesses, contractors, government
+agencies, nonprofit organizations, and educational institutions. A person or
+entity may charge for its professional services and for reports, analyses, and
+other client deliverables produced through use of the software. Such charges do
+not, by themselves, constitute prohibited commercialization of the software.
+
+This additional permission does not grant permission to reproduce, distribute,
+license, sublicense, sell, rent, rebrand, or provide paid access to the Licensed
+Material or adaptations as a commercial software product, including through a
+paid hosted, subscription, or software-as-a-service offering. Such activities
+require separate authorization from the applicable rights holder unless they
+are already permitted by applicable law or the standard CC license.
+
+For clarity, this permission concerns the Licensed Material, not independently
+created software that merely performs similar functions without copying
+protected expression. It does not create exclusive rights over ideas, methods,
+workflows, or functionality.
+
+3. ATTRIBUTION, SHARING, AND MODIFICATIONS
+
+Users exercising the standard CC BY-NC-SA 4.0 grant must comply with its
+attribution and ShareAlike requirements, including retaining applicable notices,
+providing a license link, and indicating modifications when sharing material.
+
+The additional permission in Section 2 is intended for professional use of the
+software and does not authorize commercial redistribution of the software.
+Recipients distributing adapted Licensed Material under the standard CC grant
+must satisfy the ShareAlike provisions of CC BY-NC-SA 4.0. They should preserve
+this additional-permission notice so subsequent users can identify the
+licensor's separate grant; a recipient may not purport to grant permissions
+on behalf of the original licensor beyond those actually granted.
+
+Private modifications need not be published solely because they are made or
+used internally. Nothing here requires the disclosure of confidential case
+information, private data, or client work product.
+
+4. USER CONTENT AND CASE MATERIALS EXCLUDED
+
+This license does not apply to materials supplied, created, processed, stored,
+imported, or exported by users merely because they interact with the software.
+Excluded materials include, without limitation:
+
+- incident and case records, case information, and investigative notes;
+- photographs, video, audio, panoramas, and other evidence;
+- imported data, metadata, attachments, and source documents;
+- events, timelines, annotations, charts, and investigative work product;
+- generated or exported reports, files, documents, and tour or chart packages;
+- agency, department, client, and organization names, seals, and logos; and
+- other user-provided or user-generated content.
+
+Rights in these materials remain with their respective rights holders. The
+software licensor does not claim ownership of user content by reason of its
+use with the software. Where an export incorporates original Licensed Material
+(such as application code in an interactive exported chart), the software
+portion remains subject to its applicable license; the user's underlying case
+data and work product do not thereby become CC-licensed.
+
+5. THIRD-PARTY COMPONENTS EXCLUDED
+
+Third-party code, libraries, fonts, images, icons, maps, and other materials
+are not relicensed by this notice. Their respective licenses and notices
+continue to govern. No permission is granted to sublicense third-party
+materials unless the relevant rights holder separately authorizes it.
+
+6. LOGOS, TRADEMARKS, AND IDENTIFYING MARKS
+
+This license does not grant trademark or service-mark rights or permission to
+use product names, logos, agency insignia, seals, badges, or other identifying
+marks except where separately authorized or permitted by law. Attribution must
+not falsely suggest endorsement, sponsorship, certification, or affiliation.
+
+7. WARRANTY AND RESPONSIBILITY
+
+The Licensed Material is provided "AS IS," without warranties or conditions,
+consistent with Section 5 of the CC BY-NC-SA 4.0 legal code and to the fullest
+extent permitted by law. Users are responsible for checking the accuracy,
+completeness, integrity, and suitability of outputs, preserving source evidence,
+and meeting applicable investigative, legal, and organizational requirements.
+
+8. INTERPRETATION
+
+The standard CC BY-NC-SA 4.0 license remains available on its own terms. The
+additional permission above expands specified professional uses and is not
+intended to impose further restrictions on rights already granted by CC
+BY-NC-SA 4.0 or available under applicable law. No rights are granted beyond
+those the licensor is authorized to license.
+
+This project uses a Creative Commons framework for software despite Creative
+Commons' recommendation to use software-specific licenses. Review these terms
+with qualified intellectual-property counsel before public distribution.
