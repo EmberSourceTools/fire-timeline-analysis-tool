@@ -6,6 +6,8 @@ An offline, browser-based application for organizing, analyzing, and presenting 
 
 The tool supports transparent, source-based reconstruction of events. It does **not** determine origin or cause, replace investigative judgment, or independently establish the reliability or admissibility of evidence.
 
+**Development Status:** Version 1.0.4 represents the initial public release of the Fire Timeline Analysis Tool. The application is under continued development, and user feedback is encouraged. Investigators should independently validate outputs before operational or evidentiary use.
+
 <p align="center">
   <img src="docs/Timeline JPG.jpeg"
        alt="Timeline JPG"
@@ -28,21 +30,22 @@ No installer or hosted account is required. The application is designed to run l
 
 ## Application preview
 
-Example of scaled timeline chart with color coded sources, estimated time windows, and event time ranges:
+**Timeline Visualization:** Example showing source-coded events, estimated time windows, and event duration ranges.
 
 <p align="center">
  <img src= "docs/TimelineChart.png"
        alt="Timeline Chart"
        width="850">
 </p>
-Example of source list:
+
+**Source Management:** Source records and associated information used to document the basis for timeline events.
 <p align="center">
  <img src= "docs/SourcesList.png"
        alt="Sources List"
        width="850">
 </p>
 
-Example of dialog box to add a new source:
+**Source Documentation:** Adding a new source, including time-reference information and clock synchronization options.
 
 <p align="center">
  <img src= "docs/Source.png"
