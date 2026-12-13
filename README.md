@@ -28,16 +28,26 @@ No installer or hosted account is required. The application is designed to run l
 
 ## Application preview
 
-[INSERT SCREENSHOT OF THE MAIN TIMELINE CHART SHOWING MULTIPLE EVENTS, EVENT LABELS, AND THE OVERALL TIMELINE VISUALIZATION]
+Example of scaled timeline chart with color coded sources, estimated time windows, and event time ranges:
 
-[INSERT SCREENSHOT OF THE SOURCE MANAGEMENT INTERFACE SHOWING SOURCE DETAILS AND ASSOCIATED EVENT INFORMATION]
+<p align="center">
+ <img src= "docs/TimelineChart.png"
+       alt="Timeline Chart"
+       width="850">
+</p>
+Example of source list:
+<p align="center">
+ <img src= "docs/SourcesList.png"
+       alt="Sources List"
+       width="850">
+</p>
 
 Example of dialog box to add a new source:
 
 <p align="center">
  <img src= "docs/Source.png"
        alt="Source"
-       width="150">
+       width="500">
 </p>
 
 ## Features
